@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ReaPack repository index. New release: raise @version in QC_MIDI.lua, commit it, then add a
+     <version> below the older ones with that commit's id in the URL and hash = 1220 + SHA-256 of the file. -->
+<index version="1" name="Quad Cortex MIDI">
+  <category name="MIDI">
+    <reapack name="QC_MIDI.lua" type="script" desc="QC MIDI - drag-and-drop MIDI commands for Neural DSP Quad Cortex">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi{\fonttbl\f0\fswiss Helvetica;}\f0\pard
+A small window with the incoming MIDI commands of the Neural DSP Quad Cortex (CorOS 4.2). Drag a tile onto a track and it becomes a named MIDI item.\par
+\par
+After installing, open Actions > Show action list, search for QC_MIDI and run it.\par
+\par
+Keep the MIDI items on a track without plugins.\par
+\par
+Unofficial. Not affiliated with or endorsed by Neural DSP.\par
+}]]></description>
+        <link rel="website" href="https://github.com/karbobrak/quad-cortex-reaper-midi">GitHub: instructions and help</link>
+      </metadata>
+      <version name="1.0" author="karbobrak" time="2026-12-22T07:57:35Z">
+        <changelog><![CDATA[First public version]]></changelog>
+        <source main="main" hash="1220843eeeb06ff93550ae64261bf18432e8ee9a49691d77881effc19288cc0b781c">https://raw.githubusercontent.com/karbobrak/quad-cortex-reaper-midi/3d34e0eb6b63e18750a4ec63ec5ff440f688702c/QC_MIDI.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <metadata>
+    <link rel="website" href="https://github.com/karbobrak/quad-cortex-reaper-midi">GitHub</link>
+  </metadata>
+</index>
