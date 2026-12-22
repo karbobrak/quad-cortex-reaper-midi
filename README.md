@@ -22,8 +22,6 @@ One Lua file. No VST, no other extensions and no connection to the unit needed.
 3. **Install the script.** Choose **Extensions > ReaPack > Browse packages...**, search for `QC MIDI`, right-click it, choose **Install** and click **OK**.
 4. **Run it.** Open **Actions > Show action list**, search for `QC_MIDI` and double-click it.
 
-To update later, choose **Extensions > ReaPack > Synchronize packages**.
-
 ### Without ReaPack
 
 1. [Open the script](https://github.com/karbobrak/quad-cortex-reaper-midi/blob/main/QC_MIDI.lua) and click the **Download raw file** icon.
@@ -32,6 +30,15 @@ To update later, choose **Extensions > ReaPack > Synchronize packages**.
 4. Run it from the action list.
 
 **Toolbar button:** right-click a toolbar, choose **Customize toolbar** and add the `QC_MIDI` action.
+
+## Update
+
+Updates are not installed automatically.
+
+- **With ReaPack:** choose **Extensions > ReaPack > Synchronize packages**. This downloads and installs the latest version.
+- **Without ReaPack:** download `QC_MIDI.lua` again and replace the old file in the `Scripts` folder.
+
+If the QC MIDI window is open, close it and run the script again to start the new version. Your existing MIDI items stay as they are.
 
 ## Setup
 
